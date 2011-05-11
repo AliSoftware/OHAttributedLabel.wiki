@@ -1,2 +1,2 @@
-* Food Reporter - http://www.foodreporter.net
+* Food Reporter - http://www.foodreporter.net / http://www.foodreporter.fr
 * 
