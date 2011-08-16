@@ -1,6 +1,7 @@
 These are a (non-exhaustive) list of projects that are known to use OHAttributedLabel
 
-* **Food Reporter** - http://www.foodreporter.net / http://www.foodreporter.fr (@AliSoftware on github)
+* **[Food Reporter](http://itunes.apple.com/fr/app/food-reporter/id404530397?mt=8)** — ([AppStore](http://itunes.apple.com/fr/app/food-reporter/id404530397?mt=8) | [WebSite EN](http://www.foodreporter.net) | [WebSite FR](http://www.foodreporter.fr)) — by @AliSoftware (me)
+* [Weave](http://itunes.apple.com/us/app/intuit-weave/id444522442)
 * _(Your project here)_
 
 _Feel free to let me know if you use OHAttributedLabel in your projects so I can add your project in the list and we can cross-reference._
