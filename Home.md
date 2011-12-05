@@ -20,7 +20,7 @@ To use this classes in your project:
 
 # Sample code & Other documentation
 
-There is no explicit documentation of the class yet (never had time to write one).
+There is no explicit documentation of the class yet (never had time to write one, should really take some).
 
 Anyway, **see the "AttributedLabel Example" sample project** which tries to demonstrate quite every standard usage of this class — including text alignment, dynamically changing the style of a range of text, adding custom links, catching the touch on links to change the default behavior, and customizing the appearance/color of links.
 
@@ -31,4 +31,6 @@ For everything else… UTSL ;-)
 
 ---
 
-Click here to see [[the projects that use this class|They use this class]]
+# Projects that use this class
+
+Click here to see a non-exhaustive list of [[the projects that use this class|They use this class]] (for those who told me about it)
