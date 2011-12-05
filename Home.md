@@ -11,6 +11,11 @@ This class **also support hyperlinks and URLs**. It can **automatically detect l
 In addition to this class, you will also find a category of NS(Mutable)AttributedString to ease creation and manipulation of common attributes of NSAttributedString (to easily change the font, style, color, ... of a range of the string). See the header file "NSAttributedString+Attributes.h" for a list of those comodity methods.
 
 
+# Projects that use this class
+
+Here is a non-exhaustive list of [[the projects that use this class|They use this class]] (for those who told me about it)
+
+
 # How to use in your project
 
 To use this classes in your project:
@@ -30,7 +35,3 @@ For everything else… UTSL ;-)
 
 * The method names should be self-explanatory (hopefully) as I respect the standard ObjC naming conventions.
 * There are doxygen/javadoc-like documentation in the headers that should also help you describe the methods
-
-# Projects that use this class
-
-Click here to see a non-exhaustive list of [[the projects that use this class|They use this class]] (for those who told me about it)
