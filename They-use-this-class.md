@@ -4,6 +4,7 @@ These are a (non-exhaustive) list of projects that are known to use OHAttributed
 * [Weave](http://itunes.apple.com/us/app/intuit-weave/id444522442)
 * [SmartQuiz](http://itunes.apple.com/us/app/smartquiz-geo-edition/id457645688?mt=8)
 * [Roadside America](http://itunes.apple.com/us/app/roadside-america/id347393479?mt=8) by [@jdandrea](https://github.com/jdandrea) (This Exit LLC)
-# [Torpedo Apps](http://launchingsoon.torpedoapps.com/)
+* [Torpedo Apps](http://launchingsoon.torpedoapps.com/)
+* [TimeableBy](http://itunes.apple.com/us/app/timeable/id481956862?ls=1&mt=8) by Ryleigh Kostash
 
 _Feel free to let me know if you use OHAttributedLabel in your projects so I can add your project in the list and we can cross-reference._
