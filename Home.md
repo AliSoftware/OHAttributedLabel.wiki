@@ -24,6 +24,8 @@ There is no explicit documentation of the class yet (never had time to write one
 
 Anyway, **see the "AttributedLabel Example" sample project** which tries to demonstrate quite every standard usage of this class — including text alignment, dynamically changing the style of a range of text, adding custom links, catching the touch on links to change the default behavior, and customizing the appearance/color of links.
 
+There is also a lot of people using this class and talking about it **on [stackoverflow](http://stackoverflow.com/search?q=OHAttributedLabel)** so you will probably find your answers there too.
+
 For everything else… UTSL ;-)
 
 * The method names should be self-explanatory (hopefully) as I respect the standard ObjC naming conventions.
