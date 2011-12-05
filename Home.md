@@ -29,8 +29,6 @@ For everything else… UTSL ;-)
 * The method names should be self-explanatory (hopefully) as I respect the standard ObjC naming conventions.
 * There are doxygen/javadoc-like documentation in the headers that should also help you describe the methods
 
----
-
 # Projects that use this class
 
 Click here to see a non-exhaustive list of [[the projects that use this class|They use this class]] (for those who told me about it)
