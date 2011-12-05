@@ -7,4 +7,6 @@ These are a (non-exhaustive) list of projects that are known to use OHAttributed
 * [Torpedo Apps](http://launchingsoon.torpedoapps.com/)
 * [TimeableBy](http://itunes.apple.com/us/app/timeable/id481956862?ls=1&mt=8) by Ryleigh Kostash
 
+And many more
+
 _Feel free to let me know if you use OHAttributedLabel in your projects so I can add your project in the list and we can cross-reference._
