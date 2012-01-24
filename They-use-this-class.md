@@ -6,6 +6,7 @@ These are a (non-exhaustive) list of projects that are known to use OHAttributed
 * [Roadside America](http://itunes.apple.com/us/app/roadside-america/id347393479?mt=8) by [@jdandrea](https://github.com/jdandrea) (This Exit LLC)
 * [Torpedo Apps](http://launchingsoon.torpedoapps.com/)
 * [Timeable](http://itunes.apple.com/us/app/timeable/id481956862?ls=1&mt=8) by Ryleigh Kostash
+* [line2](http://www.line2.com/) by Toktumi, Inc.
 
 And many more
 
