@@ -8,6 +8,7 @@ These are a (non-exhaustive) list of projects that are known to use OHAttributed
 * [Timeable](http://itunes.apple.com/us/app/timeable/id481956862?ls=1&mt=8) by Ryleigh Kostash
 * [Line2](http://www.line2.com/) by Toktumi, Inc.
 * [phonetrait](http://paulsteinhilber.de/apps/phonetrait) by Paul Steinhilber : Calling poeple with style
+* [Regex Live!](http://itunes.apple.com/us/app/regex-live!/id478346905?mt=8) by Rockhold Company, LLC
 
 (And many more)
 
