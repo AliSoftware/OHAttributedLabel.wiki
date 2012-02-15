@@ -10,6 +10,7 @@ These are a (non-exhaustive) list of projects that are known to use OHAttributed
 * [phonetrait](http://paulsteinhilber.de/apps/phonetrait) by Paul Steinhilber : Calling poeple with style
 * [Regex Live!](http://itunes.apple.com/us/app/regex-live!/id478346905?mt=8) by Rockhold Company, LLC
 * [iWill XT](http://itunes.apple.com/us/app/iwill/id337489279?mt=8) & [iWill HD](http://itunes.apple.com/us/app/iwill-hd/id415889432?mt=8) by Sud Soft System
+* [AntsOnWheel](http://www.joinants.com/getapp)
 
 (And many more)
 
