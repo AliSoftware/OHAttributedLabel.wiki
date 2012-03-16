@@ -4,10 +4,10 @@ These are a (non-exhaustive) list of projects that are known to use OHAttributed
 * [Weave](http://itunes.apple.com/us/app/intuit-weave/id444522442)
 * [SmartQuiz](http://itunes.apple.com/us/app/smartquiz-geo-edition/id457645688?mt=8)
 * [Roadside America](http://itunes.apple.com/us/app/roadside-america/id347393479?mt=8) by [@jdandrea](https://github.com/jdandrea) (This Exit LLC)
-* [Dashr](http://launchingsoon.torpedoapps.com/) by Torpedo Apps
+* [Dashr](http://itunes.apple.com/us/app/dashr/id478286817?ls=1&mt=8) by Torpedo Apps
 * [Timeable](http://itunes.apple.com/us/app/timeable/id481956862?ls=1&mt=8) by Ryleigh Kostash
-* [Line2](http://www.line2.com/) by Toktumi, Inc.
-* [phonetrait](http://paulsteinhilber.de/apps/phonetrait) by Paul Steinhilber : Calling poeple with style
+* [Line2](http://itunes.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=319185557&mt=8) by Toktumi, Inc.
+* [phonetrait](http://itunes.apple.com/app/phonetrait/id479472176?ign-mpt=uo%3D6&mt=8) by Paul Steinhilber : Calling poeple with style
 * [Regex Live!](http://itunes.apple.com/us/app/regex-live!/id478346905?mt=8) by Rockhold Company, LLC
 * [iWill XT](http://itunes.apple.com/us/app/iwill/id337489279?mt=8) & [iWill HD](http://itunes.apple.com/us/app/iwill-hd/id415889432?mt=8) by Sud Soft System
 * [Ants](http://itunes.apple.com/app/ants-future-of-transport/id497440365?ls=1&mt=8) (Ants Carpooling) by Ants Labs
