@@ -10,7 +10,7 @@ These are a (non-exhaustive) list of projects that are known to use OHAttributed
 * [phonetrait](http://paulsteinhilber.de/apps/phonetrait) by Paul Steinhilber : Calling poeple with style
 * [Regex Live!](http://itunes.apple.com/us/app/regex-live!/id478346905?mt=8) by Rockhold Company, LLC
 * [iWill XT](http://itunes.apple.com/us/app/iwill/id337489279?mt=8) & [iWill HD](http://itunes.apple.com/us/app/iwill-hd/id415889432?mt=8) by Sud Soft System
-* [Ants](http://www.joinants.com/getapp) (Ants Carpooling) by Ants Labs
+* [Ants](http://itunes.apple.com/app/ants-future-of-transport/id497440365?ls=1&mt=8) (Ants Carpooling) by Ants Labs
 
 (And many more)
 
@@ -25,7 +25,7 @@ These are a (non-exhaustive) list of projects that are known to use OHAttributed
 [![phonetrait](http://a3.mzstatic.com/us/r1000/116/Purple/19/c5/c4/mzm.rccskdaz.100x100-75.jpg)](http://paulsteinhilber.de/apps/phonetrait)
 [![Regex Live!](http://a3.mzstatic.com/us/r1000/106/Purple/e8/d0/ca/mzl.jcxxqssh.100x100-75.jpg)](http://itunes.apple.com/us/app/regex-live!/id478346905?mt=8)
 [![iWill HD](http://a5.mzstatic.com/us/r1000/093/Purple/ff/70/df/mzl.uqxvrtuj.100x100-75.jpg)](http://itunes.apple.com/us/app/iwill-hd/id415889432?mt=8)
-[![Ants](http://a3.mzstatic.com/us/r1000/060/Purple/ad/e1/63/mzl.svllymgo.100x100-75.jpg)](http://www.joinants.com/getapp)
+[![Ants](http://a3.mzstatic.com/us/r1000/060/Purple/ad/e1/63/mzl.svllymgo.100x100-75.jpg)](http://itunes.apple.com/app/ants-future-of-transport/id497440365?ls=1&mt=8)
 
 
 _Feel free to let me know if you use OHAttributedLabel in your projects so I can add your project in the list and we can cross-reference._
