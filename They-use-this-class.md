@@ -12,6 +12,7 @@ These are a (non-exhaustive) list of projects that are known to use OHAttributed
 * [iWill XT](http://itunes.apple.com/us/app/iwill/id337489279?mt=8) & [iWill HD](http://itunes.apple.com/us/app/iwill-hd/id415889432?mt=8) by Sud Soft System
 * [Ants](http://itunes.apple.com/app/ants-future-of-transport/id497440365?ls=1&mt=8) (Ants Carpooling) by Ants Labs
 * [Klikt](http://itunes.apple.com/us/app/klikt/id469435510?mt=8) by Muzlak LLC
+* [Frankenstein](http://www.inklestudios.com/archives/tag/frankenstein) (and other books) by Inkle
 
 (And many more)
 
