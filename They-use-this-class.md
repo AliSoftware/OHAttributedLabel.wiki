@@ -11,6 +11,7 @@ These are a (non-exhaustive) list of projects that are known to use OHAttributed
 * [Regex Live!](http://itunes.apple.com/us/app/regex-live!/id478346905?mt=8) by Rockhold Company, LLC
 * [iWill XT](http://itunes.apple.com/us/app/iwill/id337489279?mt=8) & [iWill HD](http://itunes.apple.com/us/app/iwill-hd/id415889432?mt=8) by Sud Soft System
 * [Ants](http://itunes.apple.com/app/ants-future-of-transport/id497440365?ls=1&mt=8) (Ants Carpooling) by Ants Labs
+* [Klikt](http://itunes.apple.com/us/app/klikt/id469435510?mt=8) by Muzlak LLC
 
 (And many more)
 
@@ -26,6 +27,7 @@ These are a (non-exhaustive) list of projects that are known to use OHAttributed
 [![Regex Live!](http://a3.mzstatic.com/us/r1000/106/Purple/e8/d0/ca/mzl.jcxxqssh.100x100-75.jpg)](http://itunes.apple.com/us/app/regex-live!/id478346905?mt=8)
 [![iWill HD](http://a5.mzstatic.com/us/r1000/093/Purple/ff/70/df/mzl.uqxvrtuj.100x100-75.jpg)](http://itunes.apple.com/us/app/iwill-hd/id415889432?mt=8)
 [![Ants](http://a3.mzstatic.com/us/r1000/060/Purple/ad/e1/63/mzl.svllymgo.100x100-75.jpg)](http://itunes.apple.com/app/ants-future-of-transport/id497440365?ls=1&mt=8)
+[![Klikt](http://a1.mzstatic.com/us/r1000/085/Purple/v4/e0/c4/0d/e0c40d45-8c07-123e-ee23-bd909caf8f2b/mzl.wigofmik.100x100-75.jpg)](http://itunes.apple.com/us/app/klikt/id469435510?mt=8)
 
 
 _Feel free to let me know if you use OHAttributedLabel in your projects so I can add your project in the list and we can cross-reference._
