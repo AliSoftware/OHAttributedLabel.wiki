@@ -1,5 +1,21 @@
 These are a (non-exhaustive) list of projects that are known to use OHAttributedLabel
 
+[![Food Reporter](http://a4.mzstatic.com/us/r1000/088/Purple/5d/84/3e/mzl.zfhijvgh.100x100-75.jpg)](http://itunes.apple.com/fr/app/food-reporter/id404530397?mt=8)
+[![Weave](http://a3.mzstatic.com/us/r1000/108/Purple/d4/a1/24/mzl.hmymsptj.100x100-75.jpg)](http://itunes.apple.com/us/app/intuit-weave/id444522442)
+[![SmartQuiz](http://a5.mzstatic.com/us/r1000/112/Purple/a4/21/65/mzm.zjbcmsay.100x100-75.jpg)](http://itunes.apple.com/us/app/smartquiz-geo-edition/id457645688?mt=8)
+[![Roadside America](http://a5.mzstatic.com/us/r1000/115/Purple/ac/03/ec/mzl.eyljxmzb.100x100-75.jpg)](http://itunes.apple.com/us/app/roadside-america/id347393479?mt=8)
+[![Dashr](http://a4.mzstatic.com/us/r1000/098/Purple/36/ee/e6/mzl.zksbcdbd.100x100-75.jpg)](http://itunes.apple.com/us/app/dashr/id478286817?ls=1&mt=8)
+[![Timeable](http://a5.mzstatic.com/us/r1000/082/Purple/dc/da/6c/mzl.qcwtptsj.100x100-75.jpg)](http://itunes.apple.com/us/app/timeable/id481956862?ls=1&mt=8)
+[![Line2](http://a1.mzstatic.com/us/r1000/107/Purple/f2/ce/2e/mzl.jwoipqwo.100x100-75.jpg)](http://itunes.apple.com/app/line2-new-phone-line-calling/id319185557?mt=8)
+[![phonetrait](http://a3.mzstatic.com/us/r1000/116/Purple/19/c5/c4/mzm.rccskdaz.100x100-75.jpg)](http://paulsteinhilber.de/apps/phonetrait)
+[![Regex Live!](http://a3.mzstatic.com/us/r1000/106/Purple/e8/d0/ca/mzl.jcxxqssh.100x100-75.jpg)](http://itunes.apple.com/us/app/regex-live!/id478346905?mt=8)
+[![iWill HD](http://a5.mzstatic.com/us/r1000/093/Purple/ff/70/df/mzl.uqxvrtuj.100x100-75.jpg)](http://itunes.apple.com/us/app/iwill-hd/id415889432?mt=8)
+[![Ants](http://a3.mzstatic.com/us/r1000/060/Purple/ad/e1/63/mzl.svllymgo.100x100-75.jpg)](http://itunes.apple.com/app/ants-future-of-transport/id497440365?ls=1&mt=8)
+[![Klikt](http://a1.mzstatic.com/us/r1000/085/Purple/v4/e0/c4/0d/e0c40d45-8c07-123e-ee23-bd909caf8f2b/mzl.wigofmik.100x100-75.jpg)](http://itunes.apple.com/us/app/klikt/id469435510?mt=8)
+…
+
+----
+
 * **[Food Reporter](http://itunes.apple.com/fr/app/food-reporter/id404530397?mt=8)** — ([AppStore](http://itunes.apple.com/fr/app/food-reporter/id404530397?mt=8) | [WebSite EN](http://www.foodreporter.net) | [WebSite FR](http://www.foodreporter.fr)) — by @AliSoftware (me)
 * [Weave](http://itunes.apple.com/us/app/intuit-weave/id444522442)
 * [SmartQuiz](http://itunes.apple.com/us/app/smartquiz-geo-edition/id457645688?mt=8)
@@ -16,20 +32,6 @@ These are a (non-exhaustive) list of projects that are known to use OHAttributed
 
 (And many more)
 
-
-[![Food Reporter](http://a4.mzstatic.com/us/r1000/088/Purple/5d/84/3e/mzl.zfhijvgh.100x100-75.jpg)](http://itunes.apple.com/fr/app/food-reporter/id404530397?mt=8)
-[![Weave](http://a3.mzstatic.com/us/r1000/108/Purple/d4/a1/24/mzl.hmymsptj.100x100-75.jpg)](http://itunes.apple.com/us/app/intuit-weave/id444522442)
-[![SmartQuiz](http://a5.mzstatic.com/us/r1000/112/Purple/a4/21/65/mzm.zjbcmsay.100x100-75.jpg)](http://itunes.apple.com/us/app/smartquiz-geo-edition/id457645688?mt=8)
-[![Roadside America](http://a5.mzstatic.com/us/r1000/115/Purple/ac/03/ec/mzl.eyljxmzb.100x100-75.jpg)](http://itunes.apple.com/us/app/roadside-america/id347393479?mt=8)
-[![Dashr](http://a4.mzstatic.com/us/r1000/098/Purple/36/ee/e6/mzl.zksbcdbd.100x100-75.jpg)](http://itunes.apple.com/us/app/dashr/id478286817?ls=1&mt=8)
-[![Timeable](http://a5.mzstatic.com/us/r1000/082/Purple/dc/da/6c/mzl.qcwtptsj.100x100-75.jpg)](http://itunes.apple.com/us/app/timeable/id481956862?ls=1&mt=8)
-[![Line2](http://a1.mzstatic.com/us/r1000/107/Purple/f2/ce/2e/mzl.jwoipqwo.100x100-75.jpg)](http://itunes.apple.com/app/line2-new-phone-line-calling/id319185557?mt=8)
-[![phonetrait](http://a3.mzstatic.com/us/r1000/116/Purple/19/c5/c4/mzm.rccskdaz.100x100-75.jpg)](http://paulsteinhilber.de/apps/phonetrait)
-[![Regex Live!](http://a3.mzstatic.com/us/r1000/106/Purple/e8/d0/ca/mzl.jcxxqssh.100x100-75.jpg)](http://itunes.apple.com/us/app/regex-live!/id478346905?mt=8)
-[![iWill HD](http://a5.mzstatic.com/us/r1000/093/Purple/ff/70/df/mzl.uqxvrtuj.100x100-75.jpg)](http://itunes.apple.com/us/app/iwill-hd/id415889432?mt=8)
-[![Ants](http://a3.mzstatic.com/us/r1000/060/Purple/ad/e1/63/mzl.svllymgo.100x100-75.jpg)](http://itunes.apple.com/app/ants-future-of-transport/id497440365?ls=1&mt=8)
-[![Klikt](http://a1.mzstatic.com/us/r1000/085/Purple/v4/e0/c4/0d/e0c40d45-8c07-123e-ee23-bd909caf8f2b/mzl.wigofmik.100x100-75.jpg)](http://itunes.apple.com/us/app/klikt/id469435510?mt=8)
-…
-
+----
 
 _Feel free to let me know if you use OHAttributedLabel in your projects so I can add your project in the list and we can cross-reference._
