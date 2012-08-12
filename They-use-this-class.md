@@ -13,6 +13,7 @@ These are a (non-exhaustive) list of projects that are known to use OHAttributed
 [![Ants](http://a3.mzstatic.com/us/r1000/060/Purple/ad/e1/63/mzl.svllymgo.100x100-75.jpg)](http://itunes.apple.com/app/ants-future-of-transport/id497440365?ls=1&mt=8)
 [![Klikt](http://a1.mzstatic.com/us/r1000/085/Purple/v4/e0/c4/0d/e0c40d45-8c07-123e-ee23-bd909caf8f2b/mzl.wigofmik.100x100-75.jpg)](http://itunes.apple.com/us/app/klikt/id469435510?mt=8)
 [![Best Travel Offline Maps](http://a3.mzstatic.com/us/r1000/085/Purple/v4/d6/c2/71/d6c27163-5416-0734-645d-34e511edb33d/mzl.hocbetdy.100x100-75.jpg)](http://itunes.apple.com/us/app/best-travel-offline-maps/id501782148?mt=8)
+[![QuickBooks Mobile](http://a5.mzstatic.com/us/r1000/119/Purple/v4/d0/77/a4/d077a439-1149-405c-aab3-a4bc8b8ec317/mzl.uyjutmgt.100x100-75)](http://itunes.apple.com/us/app/quickbooks-mobile/id393232373?mt=8)
 …
 
 ----
@@ -31,6 +32,8 @@ These are a (non-exhaustive) list of projects that are known to use OHAttributed
 * [Klikt](http://itunes.apple.com/us/app/klikt/id469435510?mt=8) by Muzlak LLC
 * [Frankenstein](http://www.inklestudios.com/archives/115) (and other books) by Inkle
 * [Best Travel Offline Maps](http://itunes.apple.com/us/app/best-travel-offline-maps/id501782148?mt=8) by Ravi Ithal
+* [QuickBooks Mobile](http://itunes.apple.com/us/app/quickbooks-mobile/id393232373?mt=8) by Intuit Inc.
+
 
 
 (And many more)
