@@ -32,7 +32,7 @@ These are a (non-exhaustive) list of projects that are known to use OHAttributed
 * [iWill XT](http://itunes.apple.com/us/app/iwill/id337489279?mt=8) & [iWill HD](http://itunes.apple.com/us/app/iwill-hd/id415889432?mt=8) by Sud Soft System
 * [Ants](http://itunes.apple.com/app/ants-future-of-transport/id497440365?ls=1&mt=8) (Ants Carpooling) by Ants Labs
 * [Klikt](http://itunes.apple.com/us/app/klikt/id469435510?mt=8) by Muzlak LLC
-* [Frankenstein](http://www.inklestudios.com/archives/115) (and other books) by Inkle
+* [Frankenstein](http://itunes.apple.com/app/frankenstein-for-ipad-iphone/id516047066) by [Inkle Studios](http://www.inklestudios.com/frankenstein) (Profile Books)
 * [Best Travel Offline Maps](http://itunes.apple.com/us/app/best-travel-offline-maps/id501782148?mt=8) by Ravi Ithal
 * [QuickBooks Mobile](http://itunes.apple.com/us/app/quickbooks-mobile/id393232373?mt=8) by Intuit Inc.
 * [A wie Affe](http://itunes.apple.com/de/app/a-wie-affe/id545238156)
