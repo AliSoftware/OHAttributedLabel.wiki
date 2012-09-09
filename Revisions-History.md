@@ -20,7 +20,7 @@ _This last optimization should reduce the time used especially when you change m
 
 This is the only change since 1.3.1 but it had to be done to better fit the naming conventions, and is needed if you want to return the default link color and underline style from your delegate methods depending on some conditions.
 
-Besides, as it changes the delegate API, and this version as been retested for various bugs and considered stable enough, it was time to increase to the enxt major version.
+Besides, as it changes the delegate API, and this version as been retested for various bugs and considered stable enough, it was time to increase to the next major version.
 
 > ### Important Note ###
 > If you update from a previous version, be sure to update your code to **change the method signature in your delegate implementation** to the new one! _(As the previous delegate method signature will stop being called in this new version, the new one being used instead)_
