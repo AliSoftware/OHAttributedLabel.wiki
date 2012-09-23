@@ -7,6 +7,11 @@ This page lists the major changes that appeared across the various `OHAttributed
 
 ----
 
+# Version 2.1.1 - iOS6 compatibility & standalone library
+
+* Removed iOS6 warnings.
+* Modified the project to create a separate library `libOHAttributedLabel.a`, to facilitate integration using an Xcode 4 workspace (see example and README
+
 # Version 2.1.0 — UIAppearance support and optimizations
 
 * Adds `UIAppearance` support for iOS5, to let you easily customize the link color and style of all of your `OHAttributedLabel` instances for your whole app, to fit your application design.
