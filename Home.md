@@ -2,15 +2,14 @@
 
 # About these classes
 
+`OHAttributedLabel` is a subclass of `UILabel` that supports `NSAttributedStrings`.
+_It has been developed prior iOS6 added support to `NSAttributedStrings` is `UILabel` directly, and can still be used to add compatibility with pre-iOS6 to your applications and more._
+
 **See [the dedicated About page](http://github.com/AliSoftware/OHAttributedLabel/wiki/About-these-classes)** for a presentation of what `OHAttributedLabel` can do.
-
-# ARC Support
-
-This project is compatible with both ARC and non-ARC projects.
 
 # How to use
 
-Using OHAttributedLabel is as simple as drag & dropping the classes in your project.
+Using OHAttributedLabel is very simple: simply add the project to your workspace and link against the library `libOHAttributedLabel.a` automatically built by the project.
 
 For more details, see [the dedicated "How To Use" page](http://github.com/AliSoftware/OHAttributedLabel/wiki/How-to-use).
 
