@@ -16,6 +16,7 @@ These are a (non-exhaustive) list of projects that are known to use OHAttributed
 [![Best Travel Offline Maps](http://a3.mzstatic.com/us/r1000/085/Purple/v4/d6/c2/71/d6c27163-5416-0734-645d-34e511edb33d/mzl.hocbetdy.100x100-75.jpg)](http://itunes.apple.com/us/app/best-travel-offline-maps/id501782148?mt=8)
 [![QuickBooks Mobile](http://a5.mzstatic.com/us/r1000/119/Purple/v4/d0/77/a4/d077a439-1149-405c-aab3-a4bc8b8ec317/mzl.uyjutmgt.100x100-75.jpg)](http://itunes.apple.com/us/app/quickbooks-mobile/id393232373?mt=8)
 [![A wie Affe](http://a5.mzstatic.com/us/r1000/083/Purple/v4/f7/da/ba/f7daba73-3c89-b8be-37d7-16c5a0217541/mzl.nlwwwguh.100x100-75.jpg)](http://itunes.apple.com/de/app/a-wie-affe/id545238156)
+[![SoundCloud](http://a3.mzstatic.com/us/r1000/065/Purple/v4/68/a7/f0/68a7f046-223e-83f9-14ef-de7e4a32feac/mzl.xiauarbs.100x100-75.jpg)](http://developer.soundcloud.com/docs/api/ios-quickstart)
 …
 
 ----
@@ -36,6 +37,8 @@ These are a (non-exhaustive) list of projects that are known to use OHAttributed
 * [Best Travel Offline Maps](http://itunes.apple.com/us/app/best-travel-offline-maps/id501782148?mt=8) by Ravi Ithal
 * [QuickBooks Mobile](http://itunes.apple.com/us/app/quickbooks-mobile/id393232373?mt=8) by Intuit Inc.
 * [A wie Affe](http://itunes.apple.com/de/app/a-wie-affe/id545238156)
+* [SoundCloud SDK](http://developer.soundcloud.com/docs/api/ios-quickstart) : The [SoundCloud iOS app](http://itunes.apple.com/fr/app/soundcloud/id336353151?mt=8) and all applications that uses their SDK
+
 
 
 
