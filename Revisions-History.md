@@ -7,6 +7,11 @@ This page lists the major changes that appeared across the various `OHAttributed
 
 ----
 
+# Version 2.2.0 - Very simple HTML or markup tags support
+
+* Added `OHASTagParser` classes to build NSAttributedString using simple HTML (`<b>`, `<u>`, `<font name=… size=…>`, `<font color=…>`) or simple markup tags ("`*bold*`", "`_underline_`", "`{red|red text}`"…)
+* Improved memory usage for link detection by recycling `NSDataDetector` instances. This also improves stability (as the DataDetectorCore library does not like to be stressed)
+
 # Version 2.1.1 - iOS6 compatibility & standalone library
 
 * Removed iOS6 warnings.
