@@ -19,7 +19,7 @@ The library also comes with very simple tag parsers to help you build `NSAttribu
 * the class `OHASTagParserHTML` can parse simple HTML tags like `<b>` and `<u>` to make bold and underlined text, change the font color using `<font color='…'>`, etc
 * the class `OHASTagParserBasicMarkup` can parse simple markup like `*bold text*`, `_underlined text_` and change the font color using markup like `{red|some red text}` or `{#ff6600|Yeah}`.
 
-_(For improvements of this feature, like adding other tags or markup languages, refer to issue #88)_
+_(For improvements of this feature, like adding other tags or markup languages, refer to [issue #88](http://github.com/AliSoftware/OHAttributedLabel/issues/88))_
 
 ### UIApperance support ###
 
