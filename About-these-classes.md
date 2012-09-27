@@ -22,7 +22,7 @@ The library also comes with very simple tag parsers to help you build `NSAttribu
         // Example 1:
         basicMarkupLabel.attributedText = [OHASTagParserBasicMarkup attributedStringByReplacingTagsInAttributedString:basicMarkupLabel.attributedText];
     
-        //Example 2:
+        // Example 2:
         NSMutableAttributedString* mas = [NSMutableAttributedString attributedStringWithString:@"Hello *you*!"];
         [OHASTagParserBasicMarkup replaceTagsInAttributedString:mas];
 
