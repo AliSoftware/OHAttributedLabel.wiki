@@ -12,7 +12,7 @@ In addition to this `OHAttributedLabel` class, you will also find a category of 
 
 There is also a category for `NSTextCheckingResult` that adds the `extendedURL` property. This property returns the same value as the `URL` value for standard link cases, and return a formatted Maps URL for `NSTextCheckingTypeAddress` link types, that will open Google Maps in iOS version before 6.0 and the Apple's Maps application in iOS 6.0 and later.
 
-### OHASMarkupParsers and simple markup support to build your attributed strings
+### OHASMarkupParsers and simple markup to build your attributed strings easily
 
 The library also comes with very simple tag parsers to help you build `NSAttributedStrings` easily using very simple tags.
 
