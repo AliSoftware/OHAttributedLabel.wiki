@@ -3,7 +3,7 @@
 # About these classes
 
 `OHAttributedLabel` is a subclass of `UILabel` that supports `NSAttributedStrings`.
-_It has been developed prior iOS6 added support to `NSAttributedStrings` is `UILabel` directly, and can still be used to add compatibility with pre-iOS6 to your applications and more._
+_It has been developed prior iOS6 added support to `NSAttributedStrings` in `UILabel`, and can still be used to add compatibility with pre-iOS6 to your applications and more customized stuff like custom links._
 
 **See [the dedicated About page](http://github.com/AliSoftware/OHAttributedLabel/wiki/About-these-classes)** for a presentation of what `OHAttributedLabel` can do.
 
