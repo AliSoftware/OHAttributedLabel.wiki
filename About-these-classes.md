@@ -29,7 +29,7 @@ The library also comes with very simple tag parsers to help you build `NSAttribu
         NSMutableAttributedString* mas = [NSMutableAttributedString attributedStringWithString:@"Hello *you*!"];
         [OHASBasicMarkupParser processMarkupInAttributedString:mas];
 
-_Note that `OHASBasicHTMLParser` is intended to be a very simple tool only to help you build attributed string easier: this is not intended to be a real and complete HTML interpreter, and will never be. For improvements of this feature, like adding other tags or markup languages, refer to [issue #88](http://github.com/AliSoftware/OHAttributedLabel/issues/88))_
+_Note that `OHASBasicHTMLParser` is intended to be a very simple tool only to help you build attributed string more easily: this is not intended to be a real and complete HTML interpreter, and will never be. For improvements of this feature, like adding other tags or markup languages, refer to [issue #88](http://github.com/AliSoftware/OHAttributedLabel/issues/88))_
 
 ### UIApperance support
 
