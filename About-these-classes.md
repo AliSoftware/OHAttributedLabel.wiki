@@ -25,7 +25,7 @@ The library also comes with very simple tag parsers to help you build `NSAttribu
         // Example 2: parse basic markup in string
         NSAttributedString* as = [OHASBasicMarkupParser attributedStringByProcessingMarkupInString:@"Hello *you*!"];
 
-        // Example 3: //process markup in-place in a mutable attributed string
+        // Example 3: process markup in-place in a mutable attributed string
         NSMutableAttributedString* mas = [NSMutableAttributedString attributedStringWithString:@"Hello *you*!"];
         [OHASBasicMarkupParser processMarkupInAttributedString:mas];
 
