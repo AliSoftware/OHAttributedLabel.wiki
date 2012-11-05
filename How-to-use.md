@@ -29,6 +29,7 @@ _**Note:** don't forget the quotes around the above settings._
 
 > This distinction is because the OHAttributedLabel project builds the "Debug" version of the library in every Build action (Build, Run, Test) of its Xcode scheme, except for the "Archive" action for which it builds the "Release" version. _If you change the scheme configuration of `OHAttributedLabel.xcodeproj` be sure to use matching search paths according to the configurations used for each case._
 
+See [issue #90](https://github.com/AliSoftware/OHAttributedLabel/issues/90) for more details.
 
 # Sample code & Other documentation
 
