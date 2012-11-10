@@ -17,6 +17,11 @@ These are a (non-exhaustive) list of projects that are known to use OHAttributed
 [![QuickBooks Mobile](http://a5.mzstatic.com/us/r1000/119/Purple/v4/d0/77/a4/d077a439-1149-405c-aab3-a4bc8b8ec317/mzl.uyjutmgt.100x100-75.jpg)](http://itunes.apple.com/us/app/quickbooks-mobile/id393232373?mt=8)
 [![A wie Affe](http://a5.mzstatic.com/us/r1000/083/Purple/v4/f7/da/ba/f7daba73-3c89-b8be-37d7-16c5a0217541/mzl.nlwwwguh.100x100-75.jpg)](http://itunes.apple.com/de/app/a-wie-affe/id545238156)
 [![SoundCloud](http://a3.mzstatic.com/us/r1000/065/Purple/v4/68/a7/f0/68a7f046-223e-83f9-14ef-de7e4a32feac/mzl.xiauarbs.100x100-75.jpg)](http://developer.soundcloud.com/docs/api/ios-quickstart)
+[![Fanatix for iPhone & iPad](http://a4.mzstatic.com/us/r1000/105/Purple/v4/82/ca/8c/82ca8c1c-446e-6a4d-7802-ca16b21e30f2/mzl.zvctljsm.100x100-75.jpg)](http://itunes.apple.com/gb/app/fanatix-for-ipad/id503896680?mt=8)
+[![Caught Offside for iPhone](http://a2.mzstatic.com/us/r1000/079/Purple/v4/2c/1c/43/2c1c4301-760e-6cd7-63ea-23b067faadd6/mzm.njftdmtf.100x100-75.jpg)](https://itunes.apple.com/us/app/caught-offside/id515902300?mt=8)
+[![Vital Football](http://a2.mzstatic.com/us/r1000/064/Purple/v4/b8/b6/24/b8b624c0-7bd7-9ad9-4622-f59c5ade36e2/mzm.jezmipto.100x100-75.jpg)](https://itunes.apple.com/us/app/vital-football/id562214217?mt=8)
+[![Tribal Football](http://a2.mzstatic.com/us/r1000/089/Purple/v4/48/ad/ce/48adceaa-3927-97ac-7425-ac8b81a518f3/mzl.urxcmrmd.100x100-75.jpg)](https://itunes.apple.com/us/app/tribal-football/id555981611?mt=8)
+[![Empire of the Kop](http://a5.mzstatic.com/us/r1000/091/Purple/v4/79/ed/0e/79ed0ef3-35cb-9b9b-2495-f0238aab0889/mzm.scipmoet.100x100-75.jpg)](https://itunes.apple.com/us/app/empire-of-the-kop/id573147755?mt=8)
 …
 
 ----
@@ -37,8 +42,12 @@ These are a (non-exhaustive) list of projects that are known to use OHAttributed
 * [Best Travel Offline Maps](http://itunes.apple.com/us/app/best-travel-offline-maps/id501782148?mt=8) by Ravi Ithal
 * [QuickBooks Mobile](http://itunes.apple.com/us/app/quickbooks-mobile/id393232373?mt=8) by Intuit Inc.
 * [A wie Affe](http://itunes.apple.com/de/app/a-wie-affe/id545238156)
-* [SoundCloud SDK](http://developer.soundcloud.com/docs/api/ios-quickstart) : The [SoundCloud iOS app](http://itunes.apple.com/fr/app/soundcloud/id336353151?mt=8) and all applications that uses their SDK
-
+* [SoundCloud SDK](http://developer.soundcloud.com/docs/api/ios-quickstart) : The [SoundCloud iOS app](http://itunes.apple.com/fr/app/soundcloud/id336353151?mt=8) and **all applications that uses the SoundCloud SDK**
+* [Fanatix for iPhone](http://itunes.apple.com/gb/app/fanatix/id471867602?mt=8) and [Fanatix for iPad](http://itunes.apple.com/gb/app/fanatix-for-ipad/id503896680?mt=8) by [Tixdaq Limited](http://www.fanatix.com/)
+* [Caught Offside for iPhone](https://itunes.apple.com/us/app/caught-offside/id515902300?mt=8) by [Tixdaq Limited](http://caughtoffside.com/live-scores/)
+* [Vital Football](https://itunes.apple.com/us/app/vital-football/id562214217?mt=8) by [Tixdaq Limited](http://www.fanatix.com/)
+* [Tribal Football](https://itunes.apple.com/us/app/tribal-football/id555981611?mt=8) by [Tixdaq Limited](http://www.fanatix.com/)
+* [Empire of the Kop](https://itunes.apple.com/us/app/empire-of-the-kop/id573147755?mt=8) by [tixdaq Limited](http://www.fanatix.com/)
 
 
 
