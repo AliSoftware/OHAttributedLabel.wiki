@@ -2,34 +2,24 @@
 
 # How to use in your project
 
-To use this classes in your project:
+There are two possible methods to include these classes in your project:
 
-1. Include the "OHAttributedLabel.xcodeproj" in your Xcode4 workspace
-2. Add the `libOHAttributedLabel.a` library **and the `CoreText.framework`** to your "Link binary with libraries" Build Phase.
-3. Add the `-ObjC` flag in the "Other Linker Flags" build settings if not present already(*)
+1. Using [Cocoapods](http://cocoapods.org):
+    * add `pod "OHAttributedLabel"` to your Podfile
 
-Then in your application code, when you want to make use of OHAttributedLabel methods, import the headers using the angle brackets syntax : `#import <OHAttributedLabel/OHAttributedLabel.h>` or `#import <OHAttributedLabel/NSAttributedString+Attributes.h>` etc.
+2. Manually:
+    * Include the `OHAttributedLabel.xcodeproj` project in your Xcode4 workspace
+    * Add the `libOHAttributedLabel.a` library **and the `CoreText.framework`** to your "Link binary with libraries" Build Phase.
+    * Add the relative path to the OHAttributedLabel source in your "User Header Search Path" Build Setting
+    * Add the `-ObjC` flag in the "Other Linker Flags" Build Setting if not present already
 
-> _(*) Note: If you use an Xcode version prior to 4.2 (and LLVM version prior to 3.0), you will need to add the `-all_load` flag in addition to the `-ObjC` flag, for the category to be loaded from the library. This is due to a bug in LLVM which has been fixed in LLVM 3.0 / Xcode 4.2 since. Updating your Xcode version is strongly recommended_
+Then in your application code, when you want to make use of OHAttributedLabel methods, import the headers as usual: `#import "OHAttributedLabel.h"` or `#import "NSAttributedString+Attributes.h"` etc.
 
-## Troubleshooting for header imports
+## Troubleshooting for header imports & library linking
 
-If the compiler has trouble importing your `<OHAttributedLabel/OHAttributedLabel.h>` headers, this is probably because it can't find the right path the headers and the generated library are copied. This can append if you don't use some standard Xcode configuration, or if your application project uses configurations named other than the standard "Debug" and "Release".
- 
-**In that case, you will need to specify explicitly the "Header Search Path" and "Library Search Path" in your application's Build Settings**:
+* If the compiler can't find the headers to import, be sure that you added quotes around the relative paths you added in your "User Header Search Path" build settings.
 
-* In your "Header Search Path" setting of your application project:
-  * add `"$(BUILD_DIR)/Debug$(EFFECTIVE_PLATFORM_NAME)/include"` for all the configurations
-  * except for the configuration you use for Archiving where you should specify `"$(BUILD_DIR)/Release$(EFFECTIVE_PLATFORM_NAME)/include"`.
-* In your "Library Search Path" setting of your application project:
-  * add `"$(BUILD_DIR)/Debug$(EFFECTIVE_PLATFORM_NAME)"` for all the configurations
-  * except for the configuration you use for Archiving where you should specify `"$(BUILD_DIR)/Release$(EFFECTIVE_PLATFORM_NAME)"`
-
-_**Note:** don't forget the quotes around the above settings._
-
-> This distinction is because the OHAttributedLabel project builds the "Debug" version of the library in every Build action (Build, Run, Test) of its Xcode scheme, except for the "Archive" action for which it builds the "Release" version. _If you change the scheme configuration of `OHAttributedLabel.xcodeproj` be sure to use matching search paths according to the configurations used for each case._
-
-See [issue #90](https://github.com/AliSoftware/OHAttributedLabel/issues/90) for more details.
+* If you use an Xcode version prior to 4.2 (and LLVM version prior to 3.0), you will need to add the `-all_load` flag in addition to the `-ObjC` flag, for the category to be loaded from the library. This is due to a bug in LLVM which has been fixed in LLVM 3.0 / Xcode 4.2 since. **In that case, updating your Xcode version is strongly recommended**.
 
 # Sample code & Other documentation
 
