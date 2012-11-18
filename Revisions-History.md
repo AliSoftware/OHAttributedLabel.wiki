@@ -16,6 +16,8 @@ _This method use an attribute named `kOHLinkAttributeName` to add to the attribu
 * `OHASBasicHTMLParser` now support `<a href="someURL">some text</a>` tags to add links
 * `OHASBasicMarkupParser` now support `[some text](someURL)` markup to add links
 
+Note that now that it is possible to add links directly to `NSAttributedStrings`, it is the preferred way to add links to a text (instead of calling `addCustomLink:inRange:` on the `OHAttributedLabel`), so that the link is attached to the string and not the label that displays it.
+
 # Version 3.1.1 - Fix issues, added @autoreleasepools
 
 * Removed "Installation" phase from compilation (Skip Install = YES) to avoid mess like in #90.  
