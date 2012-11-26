@@ -44,7 +44,7 @@ _And improved TableView example to show how to manage variable cell heights depe
 * Fixed crash in `OHASMarkupParsers` when empty match (when no text between opening and closing markup)
 * Fixed library Deployment Target (#93)
 
-# Verison 3.0.0 - Cleaner API for markup parser classes
+## Verison 3.0.0 - Cleaner API for markup parser classes
 
 * Renamed `OHASTagParser*` classes to `OHAS*Parser` names invoking markup and not tags _(as it is more flexible that just HTML tags)_.
 
@@ -67,7 +67,7 @@ _And improved TableView example to show how to manage variable cell heights depe
 
 _This last optimization should reduce the time used especially when you change multiple properties in a row._
 
-# Version 2.0.0 — Change in delegate API
+## Version 2.0.0 — Change in delegate API
 
 * Changed the name of the delegate method from `colorForLink:underlineStyle:` to `attributedLabel:colorForLink:underlineStyle:`.
 
@@ -109,7 +109,7 @@ _This trick may be simple but **increase performance a lot compared to 1.3.0 esp
 * Added `setTextIsBold:range:` method to change the font variant easily, even across `CTRuns` that use different fonts.
 * Tried to add subscript/superscript support in `NSAttributedString+Attributes`, but aborted since quite no CoreText font support it in practice.
 
-# Version 1.0.0 — First stable release. Optimizations + Xcode4/LLVM compatibility
+## Version 1.0.0 — First stable release. Optimizations + Xcode4/LLVM compatibility
 
 * Optimized CTFrame computation, fixed leaks, fixed link touch detection when `centerVertically=YES` and various other bug fixes.
 * Also fixed Clang-LLVM and Xcode4 warnings (version before 0.0.4 was developed with GCC & Xcode3)
