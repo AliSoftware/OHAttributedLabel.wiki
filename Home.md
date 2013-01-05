@@ -12,7 +12,7 @@ It also contains a category to greatly facilitate the creation and modification 
 
 # How to use
 
-Using OHAttributedLabel is very simple: simply add the project to your workspace and link against the library `libOHAttributedLabel.a` automatically built by the project.
+Using `OHAttributedLabel` is very simple: simply add the project to your workspace and link against the library `libOHAttributedLabel.a` automatically built by the project.
 
 For more details, see [the dedicated "How To Use" page](http://github.com/AliSoftware/OHAttributedLabel/wiki/How-to-use).
 
