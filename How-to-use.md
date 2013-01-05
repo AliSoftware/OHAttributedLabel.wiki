@@ -21,6 +21,10 @@ Then in your application code, when you want to make use of OHAttributedLabel me
 
 * If you use an Xcode version prior to 4.2 (and LLVM version prior to 3.0), you will need to add the `-all_load` flag in addition to the `-ObjC` flag, for the category to be loaded from the library. This is due to a bug in LLVM which has been fixed in LLVM 3.0 / Xcode 4.2 since. **In that case, updating your Xcode version is strongly recommended**.
 
+* If your workspace can't detect implicit dependencies between your application project and the `OHAttributedLabel` project, and thus does not build the `OHAttributedLabel` project automatically before your application and generate link errors:
+  * Make sure that the `libOHAttributedLabel.a` present in your application's project (in the Project Navigator on the left) is referenced as "Relative to Build Products" and not "Relative to Group" or "Relative to Project" (see the File Inspector on the right)
+  * Make sure that the relative path of this `libOHAttributedLabel.a` is only "libOHAttributedLabel.a" (as it is relative to your Build Products directoryà and not some fancy relative path with a lot of `"../../.."`. If you have some fancy path (known Xcode bug sadly still not fixed by Apple), you will need to edit your `project.pbxproj` file (inside your `.xcodeproj` bundle) to fix this ugly path.
+
 # Sample code & Other documentation
 
 There is no explicit docset or documentation of the class yet sorry (never had time to write one), but
