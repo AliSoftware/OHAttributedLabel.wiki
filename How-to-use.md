@@ -9,17 +9,18 @@ There are two possible methods to include these classes in your project:
 
 2. Manually:
     * Include the `OHAttributedLabel.xcodeproj` project in your Xcode4 workspace
-    * Add the `libOHAttributedLabel.a` library **and the `CoreText.framework`** to your "Link binary with libraries" Build Phase.
-    * Add the relative path to the OHAttributedLabel source in your "User Header Search Path" Build Setting
-    * Add the `-ObjC` flag in the "Other Linker Flags" Build Setting if not present already
+    * Build this `OHAttributedLabel.xcodeproj` project once for the "iOS Device" (not the simulator) _(1)_
+    * Add the `libOHAttributedLabel.a` library **and the `CoreText.framework`** to your **"Link binary with libraries"** Build Phase of your app project.
+    * Select the `libOHAttributedLabel.a` that has just been added to your app project in your Project Navigator on the left, and change the "Location" dropdown in the File Inspector to **"Relative to Build Products"** _(1)_
+    * Add the **`-ObjC` flag in the "Other Linker Flags"** Build Setting (if not present already)
 
-Then in your application code, when you want to make use of OHAttributedLabel methods, import the headers as usual: `#import "OHAttributedLabel.h"` or `#import "NSAttributedString+Attributes.h"` etc.
+Then in your application code, when you want to make use of OHAttributedLabel methods, you only need to import the headers with `#import <OHAttributedLabel/OHAttributedLabel.h>` or `#import <OHAttributedLabel/NSAttributedString+Attributes.h>` etc.
+
+> _(1) Note: These two steps are only necessary to avoid a bug in Xcode4 that would otherwise make Xcode fail to detect implicit dependencies between your app and the lib._
 
 ## Troubleshooting for header imports & library linking
 
-* If the compiler can't find the headers to import, be sure that you added quotes around the relative paths you added in your "User Header Search Path" build settings.
-
-* If you use an Xcode version prior to 4.2 (and LLVM version prior to 3.0), you will need to add the `-all_load` flag in addition to the `-ObjC` flag, for the category to be loaded from the library. This is due to a bug in LLVM which has been fixed in LLVM 3.0 / Xcode 4.2 since. **In that case, updating your Xcode version is strongly recommended**.
+* If you use an Xcode version prior to 4.2 (and LLVM version prior to 3.0), you will need to add the `-all_load` flag in addition to the `-ObjC` flag, for the category to be loaded from the library. This is due to a bug in LLVM which has been fixed in LLVM 3.0 / Xcode 4.2 and is now fixed. **Updating your Xcode version is strongly recommended instead of this workaround**.
 
 * If your workspace can't detect implicit dependencies between your application project and the `OHAttributedLabel` project, and thus **does not build the `OHAttributedLabel` project automatically** before your application and generate **link errors**:
   * Make sure that the `libOHAttributedLabel.a` present in your application's project (in the Project Navigator on the left) is referenced as **"Relative to Build Products"** (and not "Relative to Group" or "Relative to Project"). _see the File Inspector on the right_
