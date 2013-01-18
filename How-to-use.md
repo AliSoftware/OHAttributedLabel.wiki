@@ -27,6 +27,8 @@ Then in your application code, when you want to make use of OHAttributedLabel me
   * Make sure that the `libOHAttributedLabel.a` present in your application's project (in the Project Navigator on the left) is referenced as **"Relative to Build Products"** (and not "Relative to Group" or "Relative to Project"). _see the File Inspector on the right_
   * Make sure that the **relative path** of this `libOHAttributedLabel.a` is **only "libOHAttributedLabel.a"** (as it is relative to your Build Products directory) and **not some fancy relative path with a lot of `"../../.."`**. If you have some fancy path (known Xcode bug sadly still not fixed by Apple), you will need to edit your `project.pbxproj` file (inside your `.xcodeproj` bundle) to fix this ugly path.
 
+* If you declared configurations other than the standard "Debug" and "Release" configurations in your application project (for example say a configuration named "Distribution"), be sure to create configurations with the same name for all your other projects in the same workspace, so that when Xcode build your app with those configurations (e.g. "Distribution") and build the dependent libraries in the process, it uses a corresponding configuration for the dependent projects too _(Xcode can't guess than when you build your App using configuration "Distrib" it should compile the lib with configuration "Debug" or "Release", if no configuration "Distrib" is present in the library project!)_
+
 # Sample code & Other documentation
 
 There is no explicit docset or documentation of the class yet sorry (never had time to write one), but
