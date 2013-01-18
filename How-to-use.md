@@ -19,15 +19,25 @@ Then in your application code, when you want to make use of OHAttributedLabel me
 
 > _(1) Note: These two steps are only necessary to avoid a bug in Xcode4 that would otherwise make Xcode fail to detect implicit dependencies between your app and the lib. See below._
 
-## Troubleshooting for header imports & library linking
+## Troubleshooting for library linking issues
 
-* If you use an Xcode version prior to 4.2 (and LLVM version prior to 3.0), you will need to add the `-all_load` flag in addition to the `-ObjC` flag, for the category to be loaded from the library. This is due to a bug in LLVM which has been fixed in LLVM 3.0 / Xcode 4.2 and is now fixed. **Updating your Xcode version is strongly recommended instead of this workaround**.
+#### If you use an Xcode version prior to 4.2 (and LLVM version prior to 3.0)
 
-* If your workspace can't detect implicit dependencies between your application project and the `OHAttributedLabel` project, and thus **does not build the `OHAttributedLabel` project automatically** before your application and generate **link errors**:
+You will need to add the `-all_load` flag in addition to the `-ObjC` flag, for the category to be loaded from the library. This is due to a bug in LLVM which has been fixed in LLVM 3.0 / Xcode 4.2 and is now fixed. **Updating your Xcode version is strongly recommended instead of this workaround**.
+
+#### If your workspace can't detect implicit dependencies
+
+If you have link errors saying that the symbols for some `OHAttributedLabel` classes can't be found, this is probably because Xcode didn't correctly detect the dependency between your application project and the `OHAttributedLabel` project, and thus **did not build the `OHAttributedLabel` project before** your application.
+
+To solve this:
   * Make sure that the `libOHAttributedLabel.a` present in your application's project (in the Project Navigator on the left) is referenced as **"Relative to Build Products"** (and not "Relative to Group" or "Relative to Project"). _see the File Inspector on the right_
   * Make sure that the **relative path** of this `libOHAttributedLabel.a` is **only "libOHAttributedLabel.a"** (as it is relative to your Build Products directory) and **not some fancy relative path with a lot of `"../../.."`**. If you have some fancy path (known Xcode bug sadly still not fixed by Apple), you will need to edit your `project.pbxproj` file (inside your `.xcodeproj` bundle) to fix this ugly path.
 
-* If you declared configurations other than the standard "Debug" and "Release" configurations in your application project (for example say a configuration named "Distribution"), be sure to create configurations with the same name for all your other projects in the same workspace, so that when Xcode build your app with those configurations (e.g. "Distribution") and build the dependent libraries in the process, it uses a corresponding configuration for the dependent projects too _(Xcode can't guess than when you build your App using configuration "Distrib" it should compile the lib with configuration "Debug" or "Release", if no configuration "Distrib" is present in the library project!)_
+#### If you declared configurations other than the standard "Debug" and "Release" configurations
+
+If you have configurations other than "Debug" and "Release" in your application project (for example say a configuration named "Distribution"), be sure to create configurations with the same name for all your other projects in the same workspace, so that when Xcode build your app with those configurations (e.g. "Distribution") and build the dependent libraries in the process, it uses a corresponding configuration for the dependent projects too 
+
+> Xcode can't guess than when you build your App using configuration "Distrib" it should compile the lib with configuration "Debug" or "Release", if no configuration "Distrib" is present in the library project!
 
 # Sample code & Other documentation
 
