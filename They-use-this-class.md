@@ -2,6 +2,7 @@ These are a (non-exhaustive) list of projects that are known to use OHAttributed
 
 [![Food Reporter](http://a4.mzstatic.com/us/r1000/088/Purple/5d/84/3e/mzl.zfhijvgh.100x100-75.jpg)](http://itunes.apple.com/fr/app/food-reporter/id404530397?mt=8)
 [![Wunderlist](http://a3.mzstatic.com/us/r1000/074/Purple/v4/e9/90/93/e99093fd-6f74-c579-6626-ccb83c0b9554/mzl.oppuszqm.100x100-75.jpg)](http://itunes.apple.com/fr/app/wunderlist/id406644151?mt=8)
+[![SoundCloud](http://a3.mzstatic.com/us/r1000/065/Purple/v4/68/a7/f0/68a7f046-223e-83f9-14ef-de7e4a32feac/mzl.xiauarbs.100x100-75.jpg)](http://developer.soundcloud.com/docs/api/ios-quickstart)
 [![Weave](http://a3.mzstatic.com/us/r1000/108/Purple/d4/a1/24/mzl.hmymsptj.100x100-75.jpg)](http://itunes.apple.com/us/app/intuit-weave/id444522442)
 [![SmartQuiz](http://a5.mzstatic.com/us/r1000/112/Purple/a4/21/65/mzm.zjbcmsay.100x100-75.jpg)](http://itunes.apple.com/us/app/smartquiz-geo-edition/id457645688?mt=8)
 [![Roadside America](http://a5.mzstatic.com/us/r1000/115/Purple/ac/03/ec/mzl.eyljxmzb.100x100-75.jpg)](http://itunes.apple.com/us/app/roadside-america/id347393479?mt=8)
@@ -17,7 +18,6 @@ These are a (non-exhaustive) list of projects that are known to use OHAttributed
 [![Best Travel Offline Maps](http://a3.mzstatic.com/us/r1000/085/Purple/v4/d6/c2/71/d6c27163-5416-0734-645d-34e511edb33d/mzl.hocbetdy.100x100-75.jpg)](http://itunes.apple.com/us/app/best-travel-offline-maps/id501782148?mt=8)
 [![QuickBooks Mobile](http://a5.mzstatic.com/us/r1000/119/Purple/v4/d0/77/a4/d077a439-1149-405c-aab3-a4bc8b8ec317/mzl.uyjutmgt.100x100-75.jpg)](http://itunes.apple.com/us/app/quickbooks-mobile/id393232373?mt=8)
 [![A wie Affe](http://a5.mzstatic.com/us/r1000/083/Purple/v4/f7/da/ba/f7daba73-3c89-b8be-37d7-16c5a0217541/mzl.nlwwwguh.100x100-75.jpg)](http://itunes.apple.com/de/app/a-wie-affe/id545238156)
-[![SoundCloud](http://a3.mzstatic.com/us/r1000/065/Purple/v4/68/a7/f0/68a7f046-223e-83f9-14ef-de7e4a32feac/mzl.xiauarbs.100x100-75.jpg)](http://developer.soundcloud.com/docs/api/ios-quickstart)
 [![Fanatix for iPhone & iPad](http://a4.mzstatic.com/us/r1000/105/Purple/v4/82/ca/8c/82ca8c1c-446e-6a4d-7802-ca16b21e30f2/mzl.zvctljsm.100x100-75.jpg)](http://itunes.apple.com/gb/app/fanatix-for-ipad/id503896680?mt=8)
 [![Caught Offside for iPhone](http://a2.mzstatic.com/us/r1000/079/Purple/v4/2c/1c/43/2c1c4301-760e-6cd7-63ea-23b067faadd6/mzm.njftdmtf.100x100-75.jpg)](https://itunes.apple.com/us/app/caught-offside/id515902300?mt=8)
 [![Vital Football](http://a2.mzstatic.com/us/r1000/064/Purple/v4/b8/b6/24/b8b624c0-7bd7-9ad9-4622-f59c5ade36e2/mzm.jezmipto.100x100-75.jpg)](https://itunes.apple.com/us/app/vital-football/id562214217?mt=8)
@@ -29,6 +29,7 @@ These are a (non-exhaustive) list of projects that are known to use OHAttributed
 
 * **[Food Reporter](http://itunes.apple.com/fr/app/food-reporter/id404530397?mt=8)** — ([AppStore](http://itunes.apple.com/fr/app/food-reporter/id404530397?mt=8) | [WebSite EN](http://www.foodreporter.net) | [WebSite FR](http://www.foodreporter.fr)) — by @AliSoftware (me)
 * [Wunderlist](http://itunes.apple.com/fr/app/wunderlist/id406644151?mt=8) by 6 Wunderkinder, famous task & notes app
+* [SoundCloud SDK](http://developer.soundcloud.com/docs/api/ios-quickstart) : The [SoundCloud iOS app](http://itunes.apple.com/fr/app/soundcloud/id336353151?mt=8) and **all applications that uses the SoundCloud SDK**
 * [Weave](http://itunes.apple.com/us/app/intuit-weave/id444522442)
 * [SmartQuiz](http://itunes.apple.com/us/app/smartquiz-geo-edition/id457645688?mt=8)
 * [Roadside America](http://itunes.apple.com/us/app/roadside-america/id347393479?mt=8) by [@jdandrea](https://github.com/jdandrea) (This Exit LLC)
@@ -44,7 +45,6 @@ These are a (non-exhaustive) list of projects that are known to use OHAttributed
 * [Best Travel Offline Maps](http://itunes.apple.com/us/app/best-travel-offline-maps/id501782148?mt=8) by Ravi Ithal
 * [QuickBooks Mobile](http://itunes.apple.com/us/app/quickbooks-mobile/id393232373?mt=8) by Intuit Inc.
 * [A wie Affe](http://itunes.apple.com/de/app/a-wie-affe/id545238156)
-* [SoundCloud SDK](http://developer.soundcloud.com/docs/api/ios-quickstart) : The [SoundCloud iOS app](http://itunes.apple.com/fr/app/soundcloud/id336353151?mt=8) and **all applications that uses the SoundCloud SDK**
 * [Fanatix for iPhone](http://itunes.apple.com/gb/app/fanatix/id471867602?mt=8) and [Fanatix for iPad](http://itunes.apple.com/gb/app/fanatix-for-ipad/id503896680?mt=8) by [Tixdaq Limited](http://www.fanatix.com/)
 * [Caught Offside for iPhone](https://itunes.apple.com/us/app/caught-offside/id515902300?mt=8) by [Tixdaq Limited](http://caughtoffside.com/live-scores/)
 * [Vital Football](https://itunes.apple.com/us/app/vital-football/id562214217?mt=8) by [Tixdaq Limited](http://www.fanatix.com/)
