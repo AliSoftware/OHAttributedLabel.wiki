@@ -139,6 +139,14 @@ _This trick may be simple but **increase performance a lot compared to 1.3.0 esp
 * Accessibility label now updated when text is updated
 * some performance (`customLinks` allocation deferred, `attributedTextWithLinks` not copied anymore -- note that this introduced a regression that was fixed in 1.3.0 -- and `respondsToSelector:` check cached)
 
+### Version 1.1.3 — Minor fix for accessibility
+
+* Fixed #56 : Accessibility label not being updated when attributed text is set
+
+### Version 1.1.2 — Minor fix for brief touches
+
+* Fixed #52 : Fixes issue where brief touches on a link are ignored
+
 ### Version 1.1.1 — Fix Leaks
 
 * Fixed Apple leak (adding an attribute on an `NSAttributedString` does not release the previous affected attribute) and removed some warnings about undeclared private methods.
