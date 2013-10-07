@@ -4,7 +4,7 @@ This page lists the major changes that appeared across the various `OHAttributed
 
 You can see and download any tagged version of `OHAttributedLabel` [here](http://github.com/AliSoftware/OHAttributedLabel/tags) (or simply specify a specific version in your Podfile if you use CocoaPods).
 
-* [Versions 3.x.x](#versions-3xx) : [3.4.x](#versions-34x) - [3.3.x](#versions-33x) - [3.2.x](#versions-32x) - [3.1.x](#versions-31x) - [3.0.x](#versions-30x)
+* [Versions 3.x.x](#versions-3xx) : [3.5.x](#versions-35x) - [3.4.x](#versions-34x) - [3.3.x](#versions-33x) - [3.2.x](#versions-32x) - [3.1.x](#versions-31x) - [3.0.x](#versions-30x)
 * [Versions 2.x.x](#versions-2xx) : [2.2.x](#versions-22x) - [2.1.x](#versions-21x) - [2.0.x](#versions-20x)
 * [Versions 1.x.x](#versions-1xx) : [1.3.x](#versions-13x) - [1.2.x](#versions-12x) - [1.1.x](#versions-11x) - [1.0.x](#versions-10x)
 * [Versions 0.x.x](#versions-0xx)
@@ -12,6 +12,17 @@ You can see and download any tagged version of `OHAttributedLabel` [here](http:/
 ----
 
 # Versions 3.x.x
+
+## Versions 3.5.x
+
+### Version 3.5.0
+
+* Optimisations on constructor (`canOpenURL:`)
+* Add support for character spacing in `NSAttributedString+Attributes.h` (#127)
+* Fix bug with links (when label only contained custom links, etc) (#135, #136)
+* Fixed `OHASBasicMarkupParser` detection RegExes (#150)
+* Now also supports building fat static library (in addition to CocoaPods or manual integration in the workspace) (#132)
+* Migrated to gesture recognizers instead of touch events (#134)
 
 ## Versions 3.4.x
 
