@@ -15,6 +15,13 @@ You can see and download any tagged version of `OHAttributedLabel` [here](http:/
 
 ## Versions 3.5.x
 
+### Version 3.5.1
+
+* Fixing a leak in UITouchGestureRecognizers when not using ARC (see #161)
+* Fixing an issue with text highlight (see #162)
+
+Thanks to @mattjgalloway for all these great Pull Requests lately :+1:
+
 ### Version 3.5.0
 
 * Optimisations on constructor (`canOpenURL:`)
