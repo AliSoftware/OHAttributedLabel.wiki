@@ -15,6 +15,12 @@ You can see and download any tagged version of `OHAttributedLabel` [here](http:/
 
 ## Versions 3.5.x
 
+### Version 3.5.2
+
+* Definitely dropping ARC support
+
+_(This is mainly to avoid leak cases with non-ARC — like the one fixed in 3.5.1 — as I don't test non-ARC anymore and to ease future maintainability)_
+
 ### Version 3.5.1
 
 * Fixing a leak in UITouchGestureRecognizers when not using ARC (see #161)
